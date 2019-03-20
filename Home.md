@@ -1,7 +1,7 @@
 # Changelog
 
 **1.4.2**  
-Made Parser, OSParser, DeviceParser and UserAgentParser thread-safe.  
+Made `Parser`, `OSParser`, `DeviceParser` and `UserAgentParser` thread-safe.  
 This means the Parser can be created once and shared across multiple threads rather than having to instantiate one parser per thread.  
 The regexp yaml file that the Parser uses to initialize itself is huge so this can be a performance improvement.
 
