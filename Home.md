@@ -1,6 +1,6 @@
 # Changelog
 
-**1.4.3**
+**1.4.3**  
 Use CopyOnWriteArrayList instead of Collections.synchronizedList
 
 **1.4.2**  
