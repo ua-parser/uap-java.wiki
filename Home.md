@@ -1,5 +1,10 @@
 # Changelog
 
+**1.4.4**  
+* Update to use latest version of uap-core regexps which include support for Microsoft Edge browsers.
+* Update snakeyaml dependency to 1.26
+* use OS, Device, UserAgent constants rather than repeated new object creation
+
 **1.4.3**  
 Use CopyOnWriteArrayList instead of Collections.synchronizedList
 
