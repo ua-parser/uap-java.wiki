@@ -1,4 +1,4 @@
-# Changelog
+## Versions
 
 **1.4.4**  
 * Update to use latest version of uap-core regexps which include support for Microsoft Edge browsers.
