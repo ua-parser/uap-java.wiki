@@ -1,4 +1,4 @@
-# Publish to Sonatype OSSRH and Maven Central Repository
+## Publish to Sonatype OSSRH and Maven Central Repository
 
 Create a ~/.m2/settings.xml file with the following contents:
 ```
@@ -25,7 +25,7 @@ Create a ~/.m2/settings.xml file with the following contents:
 ```
 On Mac OS X, the `gpg.executable` property should be either `gpg` or `gpg2`.  
 
-## Instructions for Build/Deploy/Release  
+### Instructions for Build/Deploy/Release  
 1. bump pom.xml version to non-snapshot version  
 1. commit and push to github  
 1. `mvn clean deploy -P ossrh`  
@@ -39,7 +39,7 @@ On Mac OS X, the `gpg.executable` property should be either `gpg` or `gpg2`.
 1. commit and push to GitHub  
 1. update changelog wiki page  
 
-## Additional Resources for Deploying to Sonatype OSSRH and Maven Central Repository    
+### Additional Resources for Deploying to Sonatype OSSRH and Maven Central Repository    
 [Deploying to Sonatype OSSRH using Maven](http://central.sonatype.org/pages/apache-maven.html)  
 [Releasing the artifact in Sonatype OSSRH](http://central.sonatype.org/pages/releasing-the-deployment.html)  
 
