@@ -1,5 +1,10 @@
 ## Versions
 
+**1.5.0**  
+* Parser and CachingParser constructors no longer throw java.io.IOException.
+
+This introduces a breaking change so the version was bumped to 1.5.0
+
 **1.4.4**  
 * Update to use latest version of uap-core regexps which include support for Microsoft Edge browsers.
 * Update snakeyaml dependency to 1.26
