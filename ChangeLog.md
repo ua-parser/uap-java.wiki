@@ -1,5 +1,8 @@
 ## Versions
 
+**1.5.1**  
+* Update to use latest version of uap-core regexps which contains, among other changes, modifications to DuckDuckGo user-agent strings.
+
 **1.5.0**  
 * Parser and CachingParser constructors no longer throw java.io.IOException.
 
