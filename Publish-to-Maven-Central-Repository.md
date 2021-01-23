@@ -46,3 +46,11 @@ On Mac OS X, the `gpg.executable` property should be either `gpg` or `gpg2`.
 
 Sonatype OSSRH is synced with Maven Central Repository so the artifacts will appear in Maven Central Repo
 automatically shortly after releasing.  
+
+### FAQ
+**error `gpg: signing failed: Inappropriate ioctl for device` when building/deploying artifact to Sonatype**
+add the following to your `.bash_profile`
+```
+GPG_TTY=$(tty)
+export GPG_TTY
+```
