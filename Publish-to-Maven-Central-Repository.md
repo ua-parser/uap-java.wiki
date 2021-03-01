@@ -29,6 +29,7 @@ On Mac OS X, the `gpg.executable` property should be either `gpg` or `gpg2`.
 1. bump pom.xml version to non-snapshot version  
 1. commit and push to github  
 1. `mvn clean deploy -P ossrh`  
+1. enter your gpg key passphrase when prompted
 1. log in to [Sonatype OSSRH](https://oss.sonatype.org/)  
 1. click Staging Repositories  
 1. find the release `comgithubua-parser-*`  
