@@ -1,5 +1,10 @@
 ## Versions
 
+**1.5.2**
+* CachingParser cache size can now be configured via constructor param (https://github.com/ua-parser/uap-java/pull/45)
+* update to latest version of uap-core regexps
+* fix deprecation warnings in unit tests
+
 **1.5.1**  
 * Update to use latest version of uap-core regexps which contains, among other changes, modifications to DuckDuckGo user-agent strings.
 
