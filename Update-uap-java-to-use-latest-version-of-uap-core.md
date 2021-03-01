@@ -1,7 +1,7 @@
 In the uap-java project directory:
 ```
 # pull down all the latest changes to uap-java and its submodule (uap-core)
-git fetch
+git fetch --recurse-submodules
 
 # change to the submodule directory
 cd uap-core
