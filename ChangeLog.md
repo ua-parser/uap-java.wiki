@@ -1,5 +1,8 @@
 ## Versions
 
+**1.5.3 (June 18, 2022)**
+* update to latest version of uap-core regexps
+
 **1.5.2**
 * CachingParser cache size can now be configured via constructor param (https://github.com/ua-parser/uap-java/pull/45)
 * update to latest version of uap-core regexps
