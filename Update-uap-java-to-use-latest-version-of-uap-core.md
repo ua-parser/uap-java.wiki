@@ -16,6 +16,9 @@ git rebase origin/master
 # move back up to superproject (uap-java)
 cd ..
 
+# stage changes
+git add uap-core
+
 # commit uap-java's pointer to the uap-core commit-id
 git commit -m 'feat: updated to latest version of uap-core/regexp yaml file'
 
