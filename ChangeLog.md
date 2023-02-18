@@ -1,5 +1,11 @@
 ## Versions
 
+**1.5.4 (Feb 17, 2023)**
+* feat: update to latest version of uap-core/regexp yaml file
+* chore: bump snakeyaml from 1.26 to 1.33 to mitigate https://github.com/advisories/GHSA-3mc7-4q67-w48m
+* chore: upgrade maven plugins
+* feat: use yaml loader options to increase max code points in order to be able to ingest latest regex yaml file from uap-core
+
 **1.5.3 (June 18, 2022)**
 * update to latest version of uap-core regexps
 
