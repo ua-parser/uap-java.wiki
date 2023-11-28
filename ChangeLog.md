@@ -1,4 +1,7 @@
 ## Versions
+**1.6.1 (Nov 28, 2023)**
+* chore: downgrade minimum java version for sources/javadoc/building/running to 8
+
 **1.6.0 (Nov 28, 2023)**
 * chore: bump minimum java version for sources/javadoc/building/running to 11
 * chore: bump maven plugin versions to latest
