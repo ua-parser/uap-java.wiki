@@ -36,7 +36,7 @@ On Mac OS X, the `gpg.executable` property should be either `gpg` or `gpg2`.
 1. verify the contents are ok  
 1. click Close (wait for validation steps under the Activity tab to complete)  
 1. click Release  
-1. create git tag `git tag 1.6.1`
+1. create git tag `git tag v1.6.1`
 1. push tag to GitHub `git push origin --tags`
 1. bump pom.xml version to next snapshot version  
 1. commit and push to GitHub  
