@@ -1,4 +1,9 @@
 ## Versions
+**1.6.0 (Nov 28, 2023)**
+* chore: bump minimum java version for sources/javadoc/building/running to 11
+* chore: bump maven plugin versions to latest
+* security: upgrade to snakeyml 2.2 to address [security vulnerability](https://github.com/ua-parser/uap-java/security/dependabot/9)
+* feat: updated to latest version of uap-core/regexp yaml file
 
 **1.5.4 (Feb 17, 2023)**
 * feat: update to latest version of uap-core/regexp yaml file
